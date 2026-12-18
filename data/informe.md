@@ -12,7 +12,7 @@
 | i:jh_life_sciences | yahoo:0P00000ITG.F | 2026-12-16 | 1967 |  |
 | i:polar_tech | yahoo:0P0001LT4H.F | 2026-12-16 | 1539 |  |
 | i:robeco_qi_em | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU0329355670 | yahoo_isin: Yahoo solo tiene 1 datos para FHQV.F; Yahoo sin datos para LU0329355670.SG | csv: no existe data/manual/LU032935567 |
-| i:robeco_energy | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU2145461757 | yahoo_isin: Yahoo no encuentra LU2145461757 | csv: no existe data/manual/LU2145461757.csv |
+| i:robeco_energy | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU2145461757 | yahoo_isin: Yahoo sin datos para LU2145461757.SG | csv: no existe data/manual/LU2145461757.csv |
 | i:dnb_tech | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU0302296495 | yahoo_isin: Yahoo solo tiene 1 datos para CFPM.F | csv: no existe data/manual/LU0302296495.csv |
 | b:msci_world | yahoo:EUNL.DE | 2026-12-16 | 2023 |  |
 | b:acwi | yahoo:IUSQ.DE | 2026-12-16 | 2023 |  |
@@ -22,7 +22,7 @@
 | b:sx5e | yahoo:SXRT.DE | 2026-12-16 | 2023 |  |
 | b:ibex | yahoo:^IBEX | 2026-12-16 | 2037 |  |
 | b:msciem | yahoo:IS3N.DE | 2026-12-16 | 2023 |  |
-| b:nikkei | yahoo:^N225 (JPY→EUR) | 2026-12-16 | 1938 |  |
+| b:nikkei | yahoo:^N225 (JPY→EUR) | 2026-12-18 | 1939 |  |
 | b:worldsc | yahoo:IUSN.DE | 2026-12-16 | 2023 |  |
 | b:worldval | yahoo:IS3S.DE | 2026-12-16 | 2023 |  |
 | b:gold | yahoo:4GLD.DE | 2026-12-16 | 2023 |  |
