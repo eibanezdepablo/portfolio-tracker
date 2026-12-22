@@ -20,9 +20,9 @@
 | b:ndx | yahoo:SXRV.DE | 2026-12-17 | 2026 |  |
 | b:stoxx600 | yahoo:EXSA.DE | 2026-12-17 | 2025 |  |
 | b:sx5e | yahoo:SXRT.DE | 2026-12-17 | 2024 |  |
-| b:ibex | yahoo:^IBEX | 2026-12-18 | 2039 |  |
+| b:ibex | yahoo:^IBEX | 2026-12-21 | 2040 |  |
 | b:msciem | yahoo:IS3N.DE | 2026-12-17 | 2024 |  |
-| b:nikkei | yahoo:^N225 (JPY→EUR) | 2026-12-22 | 1941 |  |
+| b:nikkei | yahoo:^N225 (JPY→EUR) | 2026-12-22 | 1942 |  |
 | b:worldsc | yahoo:IUSN.DE | 2026-12-17 | 2024 |  |
 | b:worldval | yahoo:IS3S.DE | 2026-12-17 | 2024 |  |
 | b:gold | yahoo:4GLD.DE | 2026-12-17 | 2024 |  |
