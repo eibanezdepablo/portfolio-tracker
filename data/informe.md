@@ -11,7 +11,7 @@
 | i:jh_small_caps | yahoo:0P0001I1JP.F | 2026-12-30 | 1164 |  |
 | i:jh_life_sciences | yahoo:0P00000ITG.F | 2026-12-30 | 1973 |  |
 | i:polar_tech | yahoo:0P0001LT4H.F | 2026-12-30 | 1544 |  |
-| i:robeco_qi_em | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU0329355670 | yahoo_isin: Yahoo solo tiene 1 datos para FHQV.F; Yahoo sin datos para LU0329355670.SG | csv: no existe data/manual/LU032935567 |
+| i:robeco_qi_em | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU0329355670 | yahoo_isin: Yahoo sin datos para LU0329355670.SG; Yahoo solo tiene 1 datos para FHQV.F | csv: no existe data/manual/LU032935567 |
 | i:robeco_energy | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU2145461757 | yahoo_isin: Yahoo sin datos para LU2145461757.SG | csv: no existe data/manual/LU2145461757.csv |
 | i:dnb_tech | conservado de la ejecución anterior | 2026-11-12 | 2052 | morningstar: Morningstar no encuentra LU0302296495 | yahoo_isin: Yahoo solo tiene 1 datos para CFPM.F | csv: no existe data/manual/LU0302296495.csv |
 | b:msci_world | yahoo:EUNL.DE | 2026-12-30 | 2030 |  |
